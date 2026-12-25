@@ -249,6 +249,35 @@ const whatsNew = [
       </div>
     </div>
   </section>
+
+  <section id="faq" class="faq">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details open>
+          <summary>Can I play Paulo free online in my browser?</summary>
+          <p>Yes — Paulo is free to play directly in your web browser with keyboard or touch controls, no download required.</p>
+        </details>
+        <details>
+          <summary>How does Paulo play?</summary>
+          <p>Blocks of bricks fall from the sky while you run around at the bottom: dodge falling blocks, push them into complete horizontal rows to blow them away, collect coins, and unlock retro characters.</p>
+        </details>
+        <details>
+          <summary>What platforms support Paulo?</summary>
+          <p>You can play Paulo free on the web, download the Windows and macOS builds on itch.io, or play on Android via Google Play.</p>
+        </details>
+      </div>
+    </div>
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'Can I play Paulo free online in my browser?', acceptedAnswer: { '@type': 'Answer', text: 'Yes — Paulo is free to play directly in your web browser with keyboard or touch controls, no download required.' } },
+        { '@type': 'Question', name: 'How does Paulo play?', acceptedAnswer: { '@type': 'Answer', text: 'Blocks of bricks fall from the sky while you run around at the bottom: dodge falling blocks, push them into complete horizontal rows to blow them away, collect coins, and unlock retro characters.' } },
+        { '@type': 'Question', name: 'What platforms support Paulo?', acceptedAnswer: { '@type': 'Answer', text: 'You can play Paulo free on the web, download the Windows and macOS builds on itch.io, or play on Android via Google Play.' } },
+      ],
+    })} />
+  </section>
 </Base>
 
 <style>
@@ -321,4 +350,8 @@ const whatsNew = [
   .whatsnew { margin-top: 2rem; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem 1.4rem; }
   .whatsnew h3 { font-size: 1rem; margin-bottom: 0.5em; }
   .whatsnew ul { margin: 0; padding-left: 1.2em; color: var(--muted); }
+  .faq-list { display: grid; gap: 0.75rem; }
+  .faq-list details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 0.9rem 1.1rem; }
+  .faq-list summary { cursor: pointer; font-weight: 600; color: var(--text); }
+  .faq-list p { margin: 0.6rem 0 0; color: var(--muted); font-size: 0.95rem; }
 </style>

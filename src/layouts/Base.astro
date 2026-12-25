@@ -51,6 +51,25 @@ const og = new URL(`${base}images/og.png`, Astro.site);
         operatingSystem: 'Web, Android',
         author: { '@type': 'Organization', name: 'Kurage Studios', url: 'https://kuragestudios.github.io/' },
         publisher: { '@type': 'Organization', name: 'Kurage Studios', url: 'https://kuragestudios.github.io/' },
+        sameAs: [
+          'https://kuragestudios.itch.io/paulo',
+          'https://play.google.com/store/apps/details?id=com.studiokurage.paulo',
+          'https://kuragestudios.github.io/press-kit/paulo/',
+        ],
+        screenshot: [
+          new URL(`${base}images/carousel-avoid.png`, Astro.site).toString(),
+          new URL(`${base}images/carousel-push.png`, Astro.site).toString(),
+          new URL(`${base}images/carousel-collect.png`, Astro.site).toString(),
+          new URL(`${base}images/carousel-unlock.png`, Astro.site).toString(),
+        ],
+        trailer: {
+          '@type': 'VideoObject',
+          name: 'Paulo — Official Trailer',
+          description,
+          thumbnailUrl: 'https://img.youtube.com/vi/xp6RN9XDwVo/hqdefault.jpg',
+          embedUrl: 'https://www.youtube.com/embed/xp6RN9XDwVo',
+          contentUrl: 'https://www.youtube.com/watch?v=xp6RN9XDwVo',
+        },
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
       })} />
     )}
